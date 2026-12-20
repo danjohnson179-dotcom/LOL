@@ -76,3 +76,30 @@ header{z-index:5}
 #disco.battling #battle{left:calc((100% - 65px)/2);width:min(620px,calc(100% - 76px))}
 #tap{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
 @media(max-height:430px){#meter{top:28%;gap:3px}.meter-track{height:26vh;width:17px}}
+
+/* Championship round and mobile winner screen */
+#disco.battling{touch-action:none;-webkit-user-select:none;user-select:none}
+#battleLive{margin-top:8px}
+.time-track{height:9px;background:#34204d;border:1px solid #b9a5ff;border-radius:20px;overflow:hidden;margin:0 auto 6px}
+#timeFill{height:100%;width:100%;background:linear-gradient(90deg,#ff36ad,#ffe16b);transition:width .1s linear}
+#countdown{font:900 clamp(19px,5vw,30px) Arial,sans-serif;color:#fff1a5;text-shadow:0 0 12px #ff37a9;letter-spacing:0}
+.battle-stats{align-items:center}
+#result{position:absolute;inset:0;z-index:10;width:100%;height:100%;margin:0;display:grid;place-items:center;overflow:auto;touch-action:manipulation;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:radial-gradient(ellipse at 50% 35%,#632073,#170a35 55%,#090517)}
+#result[data-winner="danul"]{background:radial-gradient(ellipse at 50% 35%,#126276,#14214a 55%,#090517)}
+.winner-card{width:min(560px,100%);text-align:center;border:1px solid #ffb5eb;border-radius:26px;padding:clamp(18px,5vw,42px);background:#130b2bd9;box-shadow:0 0 45px #e83aa866}
+.winner-kicker{font:800 clamp(10px,2.5vw,15px) Consolas,monospace;letter-spacing:2px;color:#ffcf73}
+.winner-crown{font-size:clamp(52px,15vw,115px);line-height:1.25;filter:drop-shadow(0 0 18px #ffe273);animation:crownFloat 1.5s ease-in-out infinite alternate}
+@keyframes crownFloat{to{transform:translateY(-6px) rotate(4deg)}}
+#winner{font-size:clamp(38px,10vw,86px);line-height:1;font-weight:1000;letter-spacing:-.06em;color:#fff1a0;margin:8px 0;text-shadow:0 3px #f33eae,0 0 20px #f33eae}
+#winnerNote{font:700 clamp(13px,3vw,18px) Consolas,monospace;color:#f8dfff;margin:14px 0 22px}
+.winner-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.winner-actions button{min-height:44px;border-radius:30px;background:#30124c;color:#fff;border:1px solid #e6a7ff;padding:10px 15px;touch-action:manipulation}
+#again{background:linear-gradient(110deg,#fe2e9e,#7c2dff);border-color:white}
+@media(max-height:480px) and (orientation:landscape){
+ .winner-card{padding:10px 22px}.winner-crown{font-size:40px;line-height:1}#winner{font-size:38px;margin:3px 0}#winnerNote{margin:4px 0 8px}.winner-kicker{font-size:10px}.winner-actions button{min-height:38px;padding:5px 12px}
+}
+@media(prefers-reduced-motion:reduce){.winner-crown{animation:none}.time-track #timeFill{transition:none}}
+
+#winner.win-pulse,.winner-card{animation:winReveal .45s ease-out}
+@keyframes winReveal{0%{transform:scale(.94);box-shadow:0 0 0 #ff5ab9}65%{transform:scale(1.015);box-shadow:0 0 55px #ff5ab9}100%{transform:scale(1);box-shadow:0 0 45px #e83aa866}}
+@media(prefers-reduced-motion:reduce){.winner-card{animation:none}}

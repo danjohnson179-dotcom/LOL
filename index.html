@@ -40,14 +40,22 @@
 <div class="versus">VS</div>
 <div class="fighter danul"><div class="dancer" aria-hidden="true"><svg viewBox="0 0 100 120"><use href="#dancerArt"/></svg></div><strong>DANUL</strong></div>
 </div>
-<aside id="meter" hidden aria-label="Lucy tap progress"><div class="meter-title">LUCY</div><div class="meter-track" role="progressbar" aria-label="Lucy taps" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0"><div id="meterFill"></div></div><div id="meterCount">0 / 40</div></aside><div id="battleLive">
-<div class="challenge-label">40 TAPS IN 12 SECONDS</div>
-<div class="battle-stats"><span id="chance">0 taps</span><span id="countdown">12s</span></div>
+<aside id="meter" hidden aria-label="Lucy tap progress"><div class="meter-title">LUCY</div><div class="meter-track" role="progressbar" aria-label="Lucy taps" aria-valuemin="0" aria-valuemax="70" aria-valuenow="0"><div id="meterFill"></div></div><div id="meterCount">0 / 70</div></aside><div id="battleLive">
+<div class="time-track" aria-hidden="true"><div id="timeFill"></div></div><div class="challenge-label">70 TAPS IN 10 SECONDS</div>
+<div class="battle-stats"><span id="chance">0 taps</span><span id="countdown">10.0s</span></div>
 <button id="tap">TAP FOR LUCY ✦</button>
-<div class="tap-note">Tap anywhere repeatedly. Reach 40 before time runs out!</div>
+<div class="tap-note">Tap anywhere repeatedly. Reach 70 before time runs out!</div>
 </div>
-<div id="result" hidden><div class="crown">👑</div><div id="winner" role="status"></div><button id="again">↻ Battle again</button></div>
+
 </div>
+<section id="result" hidden aria-label="Winner screen">
+<div class="winner-card">
+<div class="winner-kicker">✦ LAZERLIGHT CHAMPIONSHIP ✦</div>
+<div class="winner-crown" aria-hidden="true">👑</div>
+<div id="winner" role="status"></div>
+<p id="winnerNote"></p>
+<div class="winner-actions"><button id="again">↻ Battle again</button><button id="winnerVoice">◖)) Hear name</button><button id="winnerExit">Exit</button></div>
+</div></section>
 <div id="pop" aria-hidden="true"><span>🍾</span><b>POP!</b><i>✦ ✧ ✦</i></div>
 <footer id="footer">✦ &nbsp; LUCY · LUCY · LUCY &nbsp; ✦</footer>
 </section>
