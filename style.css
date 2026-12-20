@@ -22,3 +22,45 @@ header button{min-height:44px;padding:8px 12px}
  header{flex-direction:row;align-items:center;padding-top:max(6px,env(safe-area-inset-top))}
  .hero{top:45%}.hero h1{font-size:22vh;margin:8px 0}.eyebrow,.sub,footer{font-size:10px}
 }
+
+/* Dance battle */
+#disco{touch-action:manipulation}
+header{z-index:5}
+#battle{position:absolute;z-index:2;top:28%;left:50%;transform:translateX(-50%);width:min(620px,94%);text-align:center;pointer-events:none}
+.battle-kicker,.battle-stats,.tap-note{font-family:Consolas,monospace;font-weight:bold;letter-spacing:2px;text-shadow:0 2px 8px #170020}
+.battle-kicker{font-size:clamp(11px,2.3vw,17px);color:#ffe590}
+.contestants{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,36px);margin:10px 0}
+.fighter{display:flex;flex-direction:column;align-items:center;width:36%;color:#ff70ce;text-shadow:0 0 16px currentColor}
+.fighter strong{font-size:clamp(22px,5vw,46px);font-weight:1000;letter-spacing:-.04em}
+.danul{color:#49edff}
+.dancer{font-size:clamp(55px,13vw,115px);line-height:1.25;filter:drop-shadow(0 0 16px currentColor);animation:shuffle .45s ease-in-out infinite alternate;transform-origin:bottom center}
+.danul .dancer{animation-delay:-.22s}
+.versus{font-size:clamp(20px,4vw,40px);font-weight:1000;font-style:italic;color:#fff;text-shadow:2px 2px #fa28bb}
+#battleLive,#result{width:min(360px,90%);margin:auto}
+.odds{height:8px;border-radius:10px;background:#41ddec;overflow:hidden;border:1px solid #fff8}
+#oddsFill{height:100%;width:50%;background:#ff4ab9;transition:width .12s}
+.battle-stats{display:flex;justify-content:space-between;margin:7px 0;font-size:12px}
+#tap,#again{pointer-events:auto;border:1px solid #fff;border-radius:50px;background:linear-gradient(110deg,#fe2e9e,#7c2dff);color:white;font-weight:900;letter-spacing:1px;min-height:48px;box-shadow:0 0 20px #ff2b9c66;touch-action:manipulation}
+#tap{width:100%}#tap:active{transform:scale(.96)}
+.tap-note{font-size:10px;letter-spacing:.6px;margin-top:7px;color:#ffe6fa}
+.crown{font-size:clamp(32px,7vw,65px);line-height:1.1}
+#winner{font-size:clamp(22px,5vw,42px);font-weight:1000;color:#ffe681;text-shadow:0 0 16px #ff39bc;margin:4px 0 10px}
+.champion .fighter{opacity:.65}.champion .champ{opacity:1;filter:drop-shadow(0 0 14px #ffe36c)}
+#pop{position:absolute;z-index:4;left:50%;top:43%;transform:translate(-50%,-50%);pointer-events:none;display:none;align-items:center;flex-direction:column;color:#ffe781;text-shadow:0 0 18px #ff28a8}
+#pop.show{display:flex;animation:popIn 1.3s both}
+#pop span{font-size:clamp(70px,18vw,150px)}#pop b{font-size:clamp(38px,10vw,90px);font-style:italic}#pop i{font-size:28px}
+@keyframes shuffle{from{transform:rotate(-12deg) translateY(0)}to{transform:rotate(12deg) translateY(-9px)}}
+@keyframes popIn{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(-15deg)}20%,70%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(4deg)}100%{opacity:0;transform:translate(-50%,-65%) scale(1.15)}}
+#disco.battling .hero{display:none}
+#disco.battling footer{color:#ffe681}
+@media(max-height:600px){#battle{top:22%}.dancer{font-size:clamp(38px,10vh,75px)}.contestants{margin:3px 0}.fighter strong{font-size:22px}.battle-kicker{font-size:11px}.tap-note{margin-top:3px}#tap,#again{min-height:40px;padding:6px 12px}#disco footer{display:none}}
+@media(max-height:430px) and (orientation:landscape){#battle{top:20%}.dancer{font-size:34px}.contestants{gap:14px}.battle-stats{margin:3px 0}.battle-kicker{font-size:10px}.tap-note{font-size:9px}}
+
+.dance-symbols{position:absolute;width:0;height:0;overflow:hidden}
+.dancer{position:relative;line-height:1;font-size:initial}
+.dancer svg{display:block;width:clamp(65px,16vw,135px);height:auto;overflow:visible}
+.arm-left,.arm-right{transform-box:fill-box;transform-origin:center bottom;animation:arms .45s ease-in-out infinite alternate}
+.arm-right{animation-delay:-.22s}
+@keyframes arms{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}
+.champ .dancer:before{content:"👑";position:absolute;top:-22%;left:50%;transform:translateX(-50%);font-size:clamp(25px,6vw,54px);filter:drop-shadow(0 0 9px #ffdd54);z-index:1}
+@media(max-height:600px){.dancer svg{width:clamp(35px,9vh,80px)}}

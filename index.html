@@ -1,7 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#100b32"><title>Lucy’s Lazerlight Disco</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#100b32">
+<title>Lucy’s Lazerlight Disco</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body><main>
-<section id="terminal"><div class="terminal-box"><div class="bar"><span>● ● ●</span><span>LAZERLIGHT / ENTRY CONSOLE</span><span>v.01</span></div><div class="console"><div class="muted">LZ SYSTEMS  /  NIGHT MODE</div><div id="typing" aria-live="polite"></div><form id="entry" hidden><label for="id">Please input your unique ID</label><div class="inputline"><span>&gt;</span><input id="id" autocomplete="off" autocapitalize="none" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="Type Lazerlight" required><button>ENTER ↵</button></div><div id="error" role="status"></div></form></div></div><p class="hint">✦ &nbsp; AN INTERACTIVE NIGHT OUT &nbsp; ✦</p></section>
-<section id="disco" hidden><canvas id="scene"></canvas><header><b>✦ LAZERLIGHT</b><div><button id="sound">♫ Music on</button><button id="voice">◖)) Voice on</button><button id="exit">Exit</button></div></header><div class="hero"><div class="eyebrow">✧ &nbsp; THE DISCO IS LIVE &nbsp; ✧</div><h1>LUCY</h1><div class="sub">★ &nbsp; QUEEN OF THE DANCEFLOOR &nbsp; ★</div></div><footer>✦ &nbsp; LUCY · LUCY · LUCY &nbsp; ✦</footer></section>
+<section id="terminal">
+<div class="terminal-box">
+<div class="bar"><span>● ● ●</span><span>LAZERLIGHT / ENTRY CONSOLE</span><span>v.02</span></div>
+<div class="console"><div class="muted">LZ SYSTEMS / NIGHT MODE</div><div id="typing" aria-live="polite"></div>
+<form id="entry" hidden><label for="id">Please input your unique ID</label><div class="inputline"><span>&gt;</span><input id="id" autocomplete="off" autocapitalize="none" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="Type Lazerlight" required><button>ENTER ↵</button></div><div id="error" role="status"></div></form>
+</div></div><p class="hint">✦ &nbsp; AN INTERACTIVE NIGHT OUT &nbsp; ✦</p>
+</section>
+<svg class="dance-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="dancerArt" viewBox="0 0 100 120">
+<g class="arm-left" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M38 43 L23 55 L12 32"/></g>
+<g class="arm-right" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M62 43 L78 53 L89 28"/></g>
+<path d="M39 69 L34 92 L20 109 M59 69 L66 91 L82 108" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 38 Q50 32 62 38 L69 67 Q50 79 31 67 Z" fill="currentColor"/>
+<path d="M40 40 L50 55 L60 40 M35 66 L65 66" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="50" cy="23" r="13" fill="currentColor"/>
+<path d="M36 23 Q34 5 49 5 Q66 4 65 24 Q56 15 49 14 Q42 24 36 23" fill="#fff"/>
+<path d="M43 25 L46 25 M54 25 L57 25" stroke="#170c32" stroke-width="2.5" stroke-linecap="round"/>
+</symbol>
+</svg>
+<section id="disco" hidden>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header><b>✦ LAZERLIGHT</b><div><button id="sound">♫ Music on</button><button id="voice">◖)) Voice on</button><button id="exit">Exit</button></div></header>
+<div class="hero" id="hero"><div class="eyebrow">✧ &nbsp; THE DISCO IS LIVE &nbsp; ✧</div><h1>LUCY</h1><div class="sub">★ &nbsp; QUEEN OF THE DANCEFLOOR &nbsp; ★</div></div>
+<div id="battle" hidden>
+<div class="battle-kicker">✦ LAZERLIGHT DANCE BATTLE ✦</div>
+<div class="contestants">
+<div class="fighter lucy"><div class="dancer" aria-hidden="true"><svg viewBox="0 0 100 120"><use href="#dancerArt"/></svg></div><strong>LUCY</strong></div>
+<div class="versus">VS</div>
+<div class="fighter danul"><div class="dancer" aria-hidden="true"><svg viewBox="0 0 100 120"><use href="#dancerArt"/></svg></div><strong>DANUL</strong></div>
+</div>
+<div id="battleLive">
+<div class="odds"><div id="oddsFill"></div></div>
+<div class="battle-stats"><span id="chance">Lucy 50%</span><span id="countdown">12s</span></div>
+<button id="tap">TAP FOR LUCY ✦</button>
+<div class="tap-note">Tap anywhere to boost Lucy’s chances!</div>
+</div>
+<div id="result" hidden><div class="crown">👑</div><div id="winner" role="status"></div><button id="again">↻ Battle again</button></div>
+</div>
+<div id="pop" aria-hidden="true"><span>🍾</span><b>POP!</b><i>✦ ✧ ✦</i></div>
+<footer id="footer">✦ &nbsp; LUCY · LUCY · LUCY &nbsp; ✦</footer>
+</section>
 </main><script src="app.js"></script></body></html>
 
