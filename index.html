@@ -32,7 +32,7 @@
 <section id="disco" hidden>
 <canvas id="scene" aria-hidden="true"></canvas>
 <header><b>✦ LAZERLIGHT</b><div><button id="sound">♫ Music on</button><button id="voice">◖)) Voice on</button><button id="exit">Exit</button></div></header>
-<div class="hero" id="hero"><div class="eyebrow">✧ &nbsp; THE DISCO IS LIVE &nbsp; ✧</div><h1>LUCY</h1><div class="sub">★ &nbsp; QUEEN OF THE DANCEFLOOR &nbsp; ★</div></div>
+<div class="hero" id="hero"><div class="eyebrow">✧ &nbsp; THE DISCO IS LIVE &nbsp; ✧</div><h1>LUCY</h1><div class="sub">★ &nbsp; DANUL ARRIVES IN <span id="arrival">5</span>s &nbsp; ★</div></div>
 <div id="battle" hidden>
 <div class="battle-kicker">✦ LAZERLIGHT DANCE BATTLE ✦</div>
 <div class="contestants">
@@ -40,11 +40,11 @@
 <div class="versus">VS</div>
 <div class="fighter danul"><div class="dancer" aria-hidden="true"><svg viewBox="0 0 100 120"><use href="#dancerArt"/></svg></div><strong>DANUL</strong></div>
 </div>
-<div id="battleLive">
-<div class="odds"><div id="oddsFill"></div></div>
-<div class="battle-stats"><span id="chance">Lucy 50%</span><span id="countdown">12s</span></div>
+<aside id="meter" hidden aria-label="Lucy tap progress"><div class="meter-title">LUCY</div><div class="meter-track" role="progressbar" aria-label="Lucy taps" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0"><div id="meterFill"></div></div><div id="meterCount">0 / 40</div></aside><div id="battleLive">
+<div class="challenge-label">40 TAPS IN 12 SECONDS</div>
+<div class="battle-stats"><span id="chance">0 taps</span><span id="countdown">12s</span></div>
 <button id="tap">TAP FOR LUCY ✦</button>
-<div class="tap-note">Tap anywhere to boost Lucy’s chances!</div>
+<div class="tap-note">Tap anywhere repeatedly. Reach 40 before time runs out!</div>
 </div>
 <div id="result" hidden><div class="crown">👑</div><div id="winner" role="status"></div><button id="again">↻ Battle again</button></div>
 </div>
@@ -52,4 +52,5 @@
 <footer id="footer">✦ &nbsp; LUCY · LUCY · LUCY &nbsp; ✦</footer>
 </section>
 </main><script src="app.js"></script></body></html>
+
 
